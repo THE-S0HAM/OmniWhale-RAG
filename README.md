@@ -156,5 +156,3 @@ MIT License - See LICENSE file for details
 - Nomic AI for unified embeddings
 
 ---
-
-**Built with ❤️ for Intel Lunar Lake**
